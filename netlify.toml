@@ -1,0 +1,22 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/nexiword"
+  to = "/nexiword.html"
+  status = 200
+
+[[redirects]]
+  from = "/nexideck"
+  to = "/nexideck.html"
+  status = 200
+
+[[redirects]]
+  from = "/nexigrid"
+  to = "/nexigrid.html"
+  status = 200
+
+[[redirects]]
+  from = "/nexipdf"
+  to = "/nexipdf.html"
+  status = 200
